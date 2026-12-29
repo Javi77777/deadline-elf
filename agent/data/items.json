@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Fly Hack-mas",
+    "deadline": "2027-01-01T23:59:00-08:00",
+    "prize": 2500,
+    "cost": 0,
+    "status": "building"
+  },
+  {
+    "name": "PARUS claim",
+    "deadline": "2026-12-29T20:31:00+07:00",
+    "prize": 0,
+    "cost": 0,
+    "status": "decide"
+  },
+  {
+    "name": "LiquidityOS claim",
+    "deadline": "2027-01-07T23:59:00+07:00",
+    "prize": 0,
+    "cost": 0,
+    "status": "waiting"
+  }
+]
